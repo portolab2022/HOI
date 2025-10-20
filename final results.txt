@@ -1,0 +1,6 @@
+ Solution                               Description  Horizon_frames  Horizon_ms  Current_weight  Future_weight  Macro_accuracy  Micro_accuracy  Average_accuracy  Consistency  vs_baseline  vs_current_only
+Solution 3            Blend Current+Future (80%/20%)               5       165.0             0.8            0.2       74.451098       65.269461         69.860279    81.536926    18.460279        -9.139721
+Solution 2            Blend Current+Future (70%/30%)               5       165.0             0.7            0.3       72.355289       63.273453         67.814371    81.237525    16.414371       -11.185629
+Solution 5 Moderate Blend (60%/40%) + Medium Horizon               4       132.0             0.6            0.4       69.760479       60.179641         64.970060    79.241517    13.570060       -14.029940
+Solution 4        Lower Kalman Noise + Short Horizon               3        99.0             0.0            1.0       63.073852       51.696607         57.385230    74.850299     5.985230       -21.614770
+Solution 1        Shorter Horizon (3 frames = 100ms)               3        99.0             0.0            1.0       59.081836       44.111776         51.596806    75.548902     0.196806       -27.403194
